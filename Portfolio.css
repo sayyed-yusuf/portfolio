@@ -273,3 +273,16 @@ nav a:hover {
 	font-size: 12px;
 	margin-right: 5px;
 }
+
+@media screen and (max-width: 770px) {
+
+	.main-container {
+		grid-template-columns: 1fr;
+		padding: 10px;
+		margin: 40px 0;
+	}
+	.main-container .sidebar {
+		height: auto;
+	}
+	
+}
