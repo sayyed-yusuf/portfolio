@@ -1,0 +1,275 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: #1e1e1e;
+	font-family: "Courier New", Courier, monospace;
+	color: #a0a0a0;
+	line-height: 1.6;
+}
+.main-container {
+	display: grid;
+	max-width: 1200px;
+	grid-template-columns: 350px 1fr;
+	gap: 40px;
+	padding-top: 40px;
+	margin: auto;
+}
+.main-content {
+	background-color: #2a2a2a;
+	border: 2px solid #3a3a3a;
+	border-radius: 16px;
+	overflow-y: scroll;
+	height: 90vh;
+	scrollbar-width: none;
+	padding: 40px;
+	text-align: justify;
+}
+
+/* Profile section */
+.profile {
+	text-align: center;
+}
+.sidebar {
+	height: 90vh;
+	background-color: #2a2a2a;
+	border: 2px solid #3a3a3a;
+	border-radius: 16px;
+	padding: 40px;
+}
+.profile img {
+	height: 120px;
+	width: 120px;
+	border-radius: 50%;
+	border: 1px solid #3a3a3a;
+}
+.profile h2 {
+	font-size: 14px;
+	font-weight: 700;
+	margin-top: 20px;
+	color: #e0e0e0;
+}
+.profile p {
+	background-color: #1e1e1e;
+	border: 1px solid #3a3a3a;
+	color: rgb(219, 144, 46);
+	padding: 5px 15px;
+	font-size: 0.8rem;
+	border-radius: 8px;
+	display: inline-block;
+	margin-top: 10px;
+}
+/* contact section */
+
+.contact {
+	border-top: 1.5px solid #3a3a3a;
+	margin-top: 30px;
+	font-size: 18px;
+	padding-top: 20px;
+}
+.heads {
+	font-weight: 500;
+	font-size: 0.8rem;
+	color: #a0a0a0;
+}
+.info {
+	color: #e0e0e0;
+	text-decoration: none;
+}
+.email,
+.phone {
+	padding-bottom: 15px;
+}
+
+/* social section */
+.social {
+	border-top: 1.5px solid #3a3a3a;
+	margin-top: 30px;
+	padding-top: 20px;
+	text-align: center;
+}
+.social img {
+	height: 70px;
+	width: 40px;
+	margin-left: 5px;
+}
+
+.social img:hover {
+	filter: brightness(0) saturate(100%) invert(93%) sepia(7%) saturate(27%) hue-rotate(53deg) brightness(106%) contrast(106%);
+
+}
+
+/* main-content */
+
+/* Navigation */
+
+#nav-bar {
+	margin-top: 10px;
+	border-bottom:2px solid #3a3a3a3a;
+	font-size: 1rem;
+	color: #e0e0e0;
+	margin-bottom: 20px;
+	padding-bottom: 20px;
+
+}
+nav {
+	display: flex;
+	justify-content: flex-end;
+	gap: 20px;
+
+}
+a {
+	color: #e0e0e0;
+	text-decoration: none;
+	transition: color 0.5 ease;
+}
+nav a:hover {
+	color: rgb(219, 144, 46);
+}
+
+/* about me */
+#about h2 {
+	color: #a0a0a0;
+	margin-bottom: 10px;
+
+}
+#about {
+	margin-bottom: 40px;
+}
+.line {
+	height: 5px;
+	width: 50px;
+	background-color:rgb(219, 144, 46); 
+	margin-bottom: 20px;
+
+}
+/* My skills */
+#skill h2 {
+	margin-bottom: 10px;
+}
+
+.items {
+	padding: 20px;
+	border-radius: 10px;
+	border: 2px solid #3a3a3a;
+	text-align: center;
+	background-color: #1e1e1e;
+	margin-top: 5px;
+	transition: transform 0.5 ease;
+	transition: transform box-shadow 0.5 ease;
+
+}
+.items h3{
+	font-size: 16px;
+	font-weight: 500;
+}
+.grid-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(120px,1fr));
+	gap: 20px;
+}
+.items img {
+	height: 70px;
+	width: 50px;
+}
+.items:hover {
+	transform: scale(1.05);
+	box-shadow: 0px 0px 10px 5px rgb(0,0,0,0.3);
+}
+/* Education */
+#education {
+	margin-top: 40px;
+	margin-bottom: 40px;
+}
+#education h2 {
+	margin-bottom: 10px;
+}
+.year {
+	font-size: 14px;
+	color: #a0a0a0;
+	margin-bottom: 5px;
+}
+.course {
+	color: #e0e0e0;
+	font-weight: 700;
+	font-size: 16px;
+	margin-bottom: 5px;
+}
+.college {
+	font-style: italic;
+	margin-bottom: 10px;
+}
+.design {
+	height: 15px;
+	width: 15px;
+	border-radius: 50%;
+	border: 3px solid #db902e;
+	position: absolute;
+	top: 5px;
+	left: 0px;
+	z-index: 5;
+	
+}
+.edufirst {
+	padding-left: 25px;
+	position: relative;
+}
+.edu {
+	position: relative;
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+.liner {
+	position: absolute;
+	top: 0px;
+	bottom: 0px;
+	width: 2px;
+	left: 6px;
+	border: 2px solid #3a3a3a;
+}
+/* card */
+#port h2 {
+	margin-bottom: 10px;
+}
+.project-content img {
+	height: 180px;
+	width: 100%;
+	object-fit: cover;
+}
+.project-content {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 25px;
+	margin-top: 30px;
+}
+.project:hover{
+	transform: translateY(-10px);
+}
+.project {
+	transition: transform 0.5s ease;
+	background-color: #1e1e1e;
+	border-radius: 12px;
+	border: 1px solid #3a3a3a;
+	overflow: hidden;
+}
+.card {
+	padding: 20px;
+}
+.card h3  {
+	color:#e0e0e0;
+	margin-bottom: 10px;
+}
+.card p {
+	margin-bottom: 10px;
+}
+.card span {
+	background-color: rgba(255,191,0,0.1);
+	color: #db902e;
+	padding: 4px 8px;
+	border-radius: 5px;
+	font-size: 12px;
+	margin-right: 5px;
+}
