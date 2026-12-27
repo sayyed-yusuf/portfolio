@@ -26,7 +26,6 @@ body {
 	height: 90vh;
 	scrollbar-width: none;
 	padding: 40px;
-	text-align: justify;
 }
 
 /* Profile section */
@@ -47,7 +46,7 @@ body {
 	border: 1px solid #3a3a3a;
 }
 .profile h2 {
-	font-size: 14px;
+	font-size: 1.5rem;
 	font-weight: 700;
 	margin-top: 20px;
 	color: #e0e0e0;
@@ -283,6 +282,21 @@ nav a:hover {
 	}
 	.main-container .sidebar {
 		height: auto;
+	}
+
+	.main-content {
+		padding: 30px;
+	}
+	.project-content {
+		gap: 10px;
+		grid-template-columns: 1fr;
+	}
+	.card {
+		padding: 20px;
+	}
+
+	#nav-bar {
+		font-size: 0.8rem;
 	}
 	
 }
